@@ -1,0 +1,24 @@
+-12.50,spesa,2026-01-14
+-3.20,caffè,2026-02-03
+-45.00,bolletta luce,2026-02-20
+-8.90,pranzo,2026-03-09
+-25.00,abbonamento palestra,2026-03-01
+-60.00,libri università,2026-03-22
+-15.00,cinema,2026-04-18
+-2.10,biglietto bus,2026-05-06
+-30.00,benzina,2026-05-27
+-9.99,abbonamento streaming,2026-06-12
+250.00,ripetizioni,2026-04-02
+-18.40,spesa,2026-07-08
+-45.00,bolletta luce,2026-07-21
+-3.50,caffè,2026-08-15
+-12.00,pizza,2026-08-30
+120.00,ripetizioni,2026-09-10
+-25.00,abbonamento palestra,2026-09-01
+-40.00,benzina,2026-10-05
+-22.30,spesa,2026-10-19
+-9.99,abbonamento streaming,2026-11-12
+-55.00,bolletta gas,2026-11-24
+180.00,ripetizioni,2026-11-03
+-7.80,pranzo,2026-12-01
+-14.00,cinema,2026-01-30
